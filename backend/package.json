@@ -1,0 +1,38 @@
+{
+  "name": "truthguard-backend",
+  "version": "1.0.0",
+  "description": "Backend API for TruthGuard fake news detection platform",
+  "main": "server.js",
+  "scripts": {
+    "dev": "nodemon server.js",
+    "start": "node server.js",
+    "lint": "node --check server.js",
+    "test": "jest --testPathPatterns=tests/ --forceExit"
+  },
+  "dependencies": {
+    "@extractus/article-extractor": "^8.0.12",
+    "@google/generative-ai": "^0.21.0",
+    "@supabase/supabase-js": "^2.101.1",
+    "axios": "^1.8.4",
+    "bcryptjs": "^2.4.3",
+    "cloudinary": "^2.10.0",
+    "cors": "^2.8.5",
+    "dotenv": "^16.4.7",
+    "express": "^4.21.2",
+    "express-rate-limit": "^8.5.2",
+    "formidable": "^3.5.2",
+    "google-auth-library": "^10.6.2",
+    "groq-sdk": "^1.1.2",
+    "jsonwebtoken": "^9.0.2",
+    "mongoose": "^8.9.5",
+    "nodemailer": "^8.0.4",
+    "openai": "^6.33.0",
+    "pdf-parse": "^1.1.1",
+    "streamifier": "^0.1.1",
+    "together-ai": "^0.38.0"
+  },
+  "devDependencies": {
+    "jest": "^30.4.2",
+    "nodemon": "^3.1.9"
+  }
+}
